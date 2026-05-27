@@ -150,7 +150,6 @@ fun LoginScreen(
 
             Button(
                 onClick = {
-                    // Login simulado - en producción validarías las credenciales
                     if (email.isNotEmpty() && password.isNotEmpty()) {
                         val user = User(
                             id = "user_${System.currentTimeMillis()}",
